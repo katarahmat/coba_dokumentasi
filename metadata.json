@@ -1,0 +1,6 @@
+{
+  "name": "SMAN 1 Teluk Kuantan Digital Documentation Center",
+  "description": "Sistem Database Dokumentasi, Galeri Digital, Slideshow Monitor Lobby, dan Buku Tamu Digital SMAN 1 Teluk Kuantan.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
